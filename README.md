@@ -107,8 +107,10 @@ drops, the torrents stop. A SOCKS5 proxy works too.
 
 ## Free and PRO
 
-- **Free:** play, stream and download at any quality and speed, with subtitles, the kill switch and parental lock.
-- **PRO:** casting, phone remote, picture-in-picture, subtitle sync and more, with a one-time payment.
+- **Free:** play, stream and download at any quality and speed, with subtitles, private mode and the kill switch.
+  After the 7-day PRO trial, 3 different searches a day.
+- **PRO:** unlimited searches, casting, phone remote, picture-in-picture, subtitle sync, parental lock, speed limits
+  and more, with a one-time payment.
   See [plans and pricing](https://warlordsoftwares.com/apps/plans-and-pricing/?product=TORRENT4K).
 
 ## Support and feedback

@@ -1,6 +1,6 @@
 name: torrent4k
 base: core22
-version: '2026.11.13'
+version: '2026.12.04'
 # Store listing. The Snap Store searches title, summary and description: the words people type
 # ("torrent client", "stream torrent", "magnet") come first. Limits: title 40, summary 78.
 title: 'Torrent4K: Torrent Client & Video Player'
@@ -37,7 +37,7 @@ description: |
 website: https://warlordsoftwares.com/apps/linux-apps/
 contact: https://warlordsoftwares.com/contact-us/
 issues: https://github.com/rishabh3354/TORRENT4K/issues
-donation: https://paypal.me/TechRishabh/10
+donation: https://www.paypal.com/paypalme/rishabh3354/5
 license: Proprietary
 grade: stable
 confinement: strict
